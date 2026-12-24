@@ -1,9 +1,12 @@
 # Solent Companion website: notes for Claude
 
-The promotional site for the Solent Companion Android app (repo `theDoodleGuy/solent-companion-`).
+The website for the Solent Companion Android app (repo `theDoodleGuy/solent-companion-`).
 Plain static HTML/CSS for GitHub Pages; keep it that way unless the owner asks otherwise.
 
-- Plan: `design/website-design.md` (brief, sitemap, copy rules, visual tokens, launch checklist).
+- Plan: `design/website-design.md` (brief, sitemap, copy rules, visual tokens).
+- Owner's aim (24 Dec 2026): no marketing and no selling. The app is free, simple and useful; the
+  site helps sailors find it, trust it and get it. Don't add marketing, growth or monetisation work
+  unless the owner asks.
 - Copy rules come from the app: never "safe"; alerts are "Advisory"; "an aid, not a navigator";
   use the app's terms (Moving Prohibited Zone (MPZ), height of tide, charted depth, clearance,
   margin, draft, Underway). Every claim must match the shipped app.

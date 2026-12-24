@@ -1,6 +1,6 @@
 # Solent Companion website
 
-The promotional site for [Solent Companion](https://github.com/theDoodleGuy/solent-companion-),
+The website for [Solent Companion](https://github.com/theDoodleGuy/solent-companion-),
 an Android companion app for sailing the Solent. Plain HTML and CSS: no build step, no framework,
 no cookies, no analytics.
 

@@ -1,17 +1,20 @@
 # Solent Companion website: design
 
-A joint plan from the marketing team (Juno, Ivy, Echo, Rowan) and the product and UX team (Rex,
-Nova, Pixel, Wren), written from the app repo's briefs:
+The plan behind the site, from the product and UX team (Rex, Nova, Pixel, Wren), written from the
+app repo's briefs:
 `documents/competition-and-niche-opportunities.md`, `documents/design-and-development-plan.md`,
 `documents/privacy-policy-draft.md` and `documents/release-and-play-console.md` in
 [solent-companion-](https://github.com/theDoodleGuy/solent-companion-).
 
-Date: 2026-10-19. Status: first version, built in this repo. Items marked **Owner** need a decision
-or a detail from you.
+Date: 2026-10-19, revised 2026-12-24. Items marked **Owner** need a decision or a detail from you.
+
+**Owner's aim (24 Dec 2026):** the app is not being sold and there is no marketing plan. It stays
+free, simple and useful, and the site's job is to let sailors find it, trust it and get it. If
+enough people use it, any extra value worth paying for can be worked out later.
 
 ---
 
-## 1. Brief (Juno, with Rex)
+## 1. Brief (Rex)
 
 ### Objective
 
@@ -46,13 +49,10 @@ Not for this site yet: racing crews, commercial skippers, Channel crossers.
 A companion that works alongside savvy navvy, Navionics or paper charts, not a rival to them.
 We never name competitors on the site; we describe the gap.
 
-### Measures (checked fortnightly)
+### How we'll know it's working
 
-| Number | Target | How we count it |
-|---|---|---|
-| Tester sign-ups | 20 before the closed test starts | Emails received (owner's inbox or form) |
-| Tester opt-ins on Play | 12+ for 14 days | Play Console |
-| Privacy URL live | Before the first upload | The page loads at its public address |
+People sign up for the test, then install it from Google Play and keep using it on the water.
+Nothing more is tracked.
 
 No analytics on the site: it matches the app's promise (no tracking) and keeps the privacy page
 honest. If we need visit counts later, use a cookieless, self-hosted counter and update the
@@ -60,7 +60,8 @@ privacy page first.
 
 ### What we're deliberately not doing
 
-No blog, no newsletter, no paid ads, no social embeds, no cookie banner (nothing to consent to).
+No marketing plan, no blog, no newsletter, no ads, no social embeds, no cookie banner (nothing
+to consent to).
 One page plus the privacy page is enough for a closed test.
 
 ---
@@ -116,10 +117,10 @@ marked `OWNER`). Either way, update the privacy page's sign-up section to match.
 
 ---
 
-## 3. Words (Ivy and Wren)
+## 3. Words (Wren)
 
-Ivy writes the selling copy; Wren checks it against the app's copy deck so the site and the app use
-the same words.
+Wren writes the copy and checks it against the app's copy deck, so the site and the app use the
+same words. Plain and factual: the site describes the app, it doesn't sell it.
 
 ### Rules carried over from the app
 
@@ -195,38 +196,7 @@ All text pairs meet 4.5:1; large headings meet 3:1 at minimum, and most meet 7:1
 
 ---
 
-## 5. Launch and growth (Rowan and Echo)
+## 5. What's left for the site
 
-Rowan owns getting testers; Echo owns the posts that point at the site. Both follow each group's
-rules: no link-dropping, and say plainly that you built it.
-
-### Where Solent sailors are (Rowan's outreach list)
-
-| Where | Ask | Notes |
-|---|---|---|
-| Your own club(s) | Notice-board post, a word at the bar, club WhatsApp | The research says test at your own club first. Best conversion. |
-| Other Solent clubs (Hamble, Lymington, Cowes, Bosham, Portsmouth harbour clubs) | Ask the cruising secretary to share once in their newsletter | Offer a short talk on the MPZ in return. |
-| RYA training centres in Hamble, Gosport, Southampton, Lymington | Let instructors try it; New Skippers are the second persona | "Show the working" is the hook. |
-| YBW forum (Practical Boat Owner / Yachting Monthly community) | One honest thread asking for testers, then answer every reply | Check the forum's self-promotion rules first. |
-| Facebook groups for Solent sailing and boat owners | One post per group, with the admin's OK | |
-
-### Posts (Echo)
-
-- **Hook for the MPZ:** "A ship coming up astern can put you inside its MPZ without you noticing.
-  We built an Android app that draws the zone. Looking for 20 Solent sailors to test it."
-- **Hook for tide gates:** "Bramble Bank at 14:30 with a 1.6 m draft: charted depth + height of
-  tide − draft. The app shows the sum, not just the answer."
-- Always end with the advisory line: "An aid, not a navigator: keep a lookout and monitor VHF 12."
-- Image: the MPZ illustration from the site (**Owner, later:** a 1200 × 630 PNG social card made from
-  `assets/img/hero-map.svg`, then add an `og:image` tag; link previews have no image until then).
-
-### Launch checklist (Juno)
-
-- [ ] **Owner:** choose the sign-up route (mailto with your address, or a Google Form link).
-- [ ] **Owner:** turn on GitHub Pages (Settings > Pages > Source: GitHub Actions). The workflow
-      in `.github/workflows/pages.yml` publishes the site on every push to `main`.
-- [ ] **Owner:** review the privacy policy wording (the draft says "not legal advice"), fill in
-      the server log retention and contact email, then set `privacy_policy_url` in the app to
-      `https://<your-pages-address>/privacy.html`.
-- [ ] Optional: a custom domain (add a `CNAME` file and set DNS).
-- [ ] At Play launch: swap the closed-test actions for the Google Play badge and link.
+- [ ] At the Play Store launch: swap the "Join the closed test" actions for the Google Play badge
+      and link.
