@@ -238,7 +238,7 @@ table = "<table>" + "".join(f"<tr><td>{a}</td>" + "".join(f'<td style="{"backgro
 turn = lambda n, t, h, c="": f'<div class="row" style="padding:3px 0;{c}"><span class="sp">{n}</span><b style="font-weight:600">{t}</b><span>{h} m</span></div>'
 phone("today", f'''<div class="pad"><div class="row"><span class="t1 sp">Southampton</span><span class="b">Change place</span></div>
 <div class="chips"><b class="on">Today</b><b>Sun 6</b><b>Mon 7</b><b>Tue 8</b><b>Wed 9</b></div><div class="m s">All times are UK time (BST)</div>
-<div class="now"><div class="t2">Now</div><div><div class="m s">Wind</div><div class="fig">NW 11 kn</div><div class="s" style="white-space:nowrap;font-size:12.5px">Force 4, gusts 15 kn</div></div><div><div class="m s">Tide</div><div class="fig">{tide(9):.1f} m</div><div class="s">Rising</div></div><div><div class="m s">Waves</div><div class="fig">0.2 m</div><div class="s">From NW</div></div></div>
+<div class="now"><div class="t2">Now</div><div><div class="m s">Wind</div><div class="fig">NW 11 kn</div><div class="s" style="white-space:nowrap;font-size:12.5px">Moderate breeze (force 4), gusts 15 kn</div></div><div><div class="m s">Tide</div><div class="fig">{tide(9):.1f} m</div><div class="s">Rising</div></div><div><div class="m s">Waves</div><div class="fig">0.2 m</div><div class="s">From NW</div></div></div>
 <div class="t2">Tides</div>{turn("Low tide", "04:54", "1.0", f"color:{MUTED}")}{turn("High tide (double)", "about 11:05 and 13:20", "4.3")}{turn("Low tide", "17:18", "1.1")}
 <div style="margin:6px 0 10px">{chart}</div><div class="t2" style="margin-bottom:4px">Hour by hour</div>{table}</div>''', "today")
 
