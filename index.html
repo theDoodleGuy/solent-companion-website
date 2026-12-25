@@ -252,81 +252,14 @@
       <div class="wrap join">
         <div>
           <span class="eyebrow">Get the app</span>
-          <h2 id="join-title">Be one of the first to have it</h2>
-          <p>It isn't on Google Play yet. Before a new app goes public, Google asks for at least 12 people to have it installed for 14 days. Join that first group and you get the app early, free.</p>
-          <ol class="steps">
-            <li>Tell us the Google email on your Android phone.</li>
-            <li>When it's ready, we email you a link to install it. There's no date yet.</li>
-            <li>Take it sailing, and tell us what helped and what got in the way.</li>
-          </ol>
-          <details class="explainer">
-            <summary>How does the first group work?</summary>
-            <div><p>Google calls it a closed test. You give us the email of the Google account on your phone and we add it to the list. When it opens, you get a link that installs the app from Google Play like any other, and it updates itself. It's free, and you can leave at any time.</p></div>
-          </details>
-          <form class="join-form" id="join-form" novalidate action="https://solent-join.randomdoodle-pm.workers.dev/join" method="post">
-            <div class="field">
-              <label for="f-email">Google account email on your phone <span class="req">(required)</span></label>
-              <p class="hint" id="f-email-hint">The address you sign in to Google Play with. It doesn't have to end in gmail.com.</p>
-              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="none" required maxlength="200" aria-describedby="f-email-hint f-email-error">
-              <p class="field-error" id="f-email-error" role="alert" hidden></p>
-            </div>
-            <div class="field">
-              <label for="f-area">Where do you sail from? <span class="req">(optional)</span></label>
-              <input id="f-area" name="area" type="text" maxlength="200" placeholder="e.g. Hythe, Hamble, Cowes">
-            </div>
-            <div class="field">
-              <label for="f-heard">How did you hear about this? <span class="req">(optional)</span></label>
-              <input id="f-heard" name="heard" type="text" maxlength="200" placeholder="e.g. Hythe Sailing Club, a friend, Facebook">
-            </div>
-            <details class="more">
-              <summary>A bit more about you (optional)</summary>
-              <div class="more-fields">
-                <div class="field">
-                  <label for="f-phone">Phone model</label>
-                  <input id="f-phone" name="phone" type="text" maxlength="100" placeholder="e.g. Pixel 7, Galaxy A54">
-                </div>
-                <div class="field">
-                  <label for="f-freq">How often do you sail the Solent?</label>
-                  <select id="f-freq" name="frequency">
-                    <option value="">Choose one</option>
-                    <option>Most weekends</option>
-                    <option>A few times a month</option>
-                    <option>A few times a year</option>
-                    <option>I'm just starting</option>
-                  </select>
-                </div>
-                <div class="field">
-                  <label for="f-name">Your name</label>
-                  <input id="f-name" name="name" type="text" autocomplete="name" maxlength="100">
-                </div>
-                <div class="field">
-                  <label for="f-boat">Boat type and draft</label>
-                  <input id="f-boat" name="boat" type="text" maxlength="200" placeholder="e.g. 32ft yacht, 1.8m draft">
-                </div>
-                <div class="field">
-                  <label for="f-notes">Anything else?</label>
-                  <textarea id="f-notes" name="notes" rows="3" maxlength="2000"></textarea>
-                </div>
-              </div>
-            </details>
-            <input type="hidden" name="src" id="f-src" value="">
-            <div class="hp" aria-hidden="true">
-              <label for="f-company">Leave this empty</label>
-              <input id="f-company" name="company" type="text" tabindex="-1" autocomplete="off">
-            </div>
-            <div class="actions">
-              <button class="button" type="submit" id="join-submit">Put me on the list</button>
-            </div>
-          </form>
-          <p class="form-status" id="join-status" role="status" tabindex="-1" hidden></p>
-          <p class="fine">Prefer email? Write to <a href="mailto:hello@solentcompanion.com">hello@solentcompanion.com</a>. We only use your details to send you the app and to ask what you think of it. <a href="privacy.html#testers">How we handle your details</a>.</p>
+          <h2 id="join-title">Coming to Google Play in the new year</h2>
+          <p>There's nothing to sign up for. When it's ready, the link will be here, and you'll install it like any other app. It's free, with no ads.</p>
+          <p class="fine">Questions? Write to <a href="mailto:hello@solentcompanion.com">hello@solentcompanion.com</a>.</p>
         </div>
         <div class="card">
           <h3>What you'll need</h3>
           <ul>
             <li>An Android phone running Android 8 or newer.</li>
-            <li>A Google account on that phone.</li>
-            <li>To keep it installed for the 14 days.</li>
           </ul>
           <h3>What you don't need</h3>
           <ul>
@@ -378,10 +311,6 @@
             <summary>Does it cover anywhere else?</summary>
             <div><p>No. It covers the Solent from the Needles to Chichester, including Southampton Water. Being made for one place is what makes it useful.</p></div>
           </details>
-          <details>
-            <summary>What happens to my email?</summary>
-            <div><p>We use it to send you the app and to ask what you think of it, nothing else. We don't share it or add you to a mailing list, and we delete it when the test ends, or sooner if you ask: write to <a href="mailto:hello@solentcompanion.com">hello@solentcompanion.com</a>.</p></div>
-          </details>
         </div>
       </div>
     </section>
@@ -402,9 +331,5 @@
   </footer>
 
   <script src="assets/js/site.js" defer></script>
-  <div class="join-bar" id="join-bar" hidden>
-    <a class="button" href="#join">Get the app</a>
-  </div>
-  <script src="assets/js/join.js" defer></script>
 </body>
 </html>

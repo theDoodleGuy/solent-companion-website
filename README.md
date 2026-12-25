@@ -21,9 +21,9 @@ python3 -m http.server 8000   # then open http://localhost:8000
 ## Publishing (owner)
 
 - The live site, solentcompanion.com, is whatever is on `main`: merging into it publishes in a minute or two.
-- **Sign-ups** go through the `solent-join` Cloudflare Worker (`worker/join-form.js`) to the owner's email.
-  Redeploy it from Cloudflare if that file changes.
-- **When the app can be installed,** put the link on the "Get the app" buttons and take the form away.
+- **There's no sign-up form** (owner, 25 Dec 2026). Its Cloudflare Worker, `solent-join`, can be deleted in Cloudflare; a
+  copy of its code is in `worker/`.
+- **When the app is on Google Play,** put its link on the "Get the app" buttons.
 
 ## Rules for the copy
 
