@@ -3,7 +3,7 @@
 @font-face{font-family:Archivo;src:url(fonts/archivo-latin-standard-normal.woff2);font-weight:100 900;font-stretch:62% 125%}
 @font-face{font-family:Archivo;font-style:italic;src:url(fonts/archivo-latin-standard-italic.woff2);font-weight:100 900;font-stretch:62% 125%}
 @font-face{font-family:Pencil;src:url(fonts/nanum-pen-script-latin-400-normal.woff2)}
-:root{--u:calc(100vw/1720);--ink:#1d2a35;--mag:#8a0e65;--buff:#f5e2b3;--green:#12703a;color-scheme:light}
+:root{--u:calc(100vw/1720);--ink:#1d2a35;--mag:#8a0e65;--deep:#153e57;--pale:#dcecf4;--green:#12703a;color-scheme:light}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;font:400 18px/1.6 Archivo,"Arial Narrow",sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
 [hidden]{display:none!important}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}img{max-width:100%}
 h1,h2,h3,p{margin:0}h2{font-size:clamp(30px,2.9vw,46px);line-height:1.08;font-weight:620;font-stretch:84%;margin-bottom:.45em;text-wrap:balance}h3{font-size:22px;line-height:1.25;font-weight:650;font-stretch:88%;margin-bottom:6px}p+p{margin-top:.8em}
@@ -21,19 +21,19 @@ nav{position:sticky;top:0;z-index:9;background:#fff;display:flex;align-items:cen
 table{border-collapse:collapse;width:100%;margin-top:18px}td,th{padding:9px 6px;text-align:center;font-weight:400;border-top:1px solid #1d2a3555}tr>:first-child{text-align:left;font-weight:600}thead th{border:0;font-weight:600}.hi{font-weight:750}.small{font-size:15px}
 .wrap{max-width:1240px;margin:auto;padding:clamp(60px,8vw,120px) max(24px,3vw)}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px}
-.buff{background:var(--buff)}.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(40px,7vw,110px)}
+.deep{background:var(--deep);color:#fff}.deep .light{background:#fff;color:var(--green)!important}.deep .light:hover{background:#dff3e6}.pale{background:var(--pale)}.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(40px,7vw,110px)}
 .mag{color:var(--mag)}#caution{padding-top:0;max-width:1240px}#caution div{border-top:2px solid;padding-top:26px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,7vw,110px)}
 #toast{position:fixed;left:50%;bottom:28px;translate:-50% 0;z-index:10;background:var(--ink);color:#fff;padding:14px 24px;width:max-content;max-width:90vw}
 details{border-top:1.5px solid var(--ink)}details:last-child{border-bottom:1.5px solid}summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;padding:17px 0;font-weight:600;font-size:20px;font-stretch:92%}summary::-webkit-details-marker{display:none}summary::after{content:"+";font-weight:400;font-size:27px;line-height:1}details[open] summary::after{content:"\2013"}details div{padding:0 40px 22px 0}
 footer{border-top:1.5px solid}footer .wrap{padding-block:44px;display:flex;gap:18px 60px;flex-wrap:wrap;font-size:16px}footer p{flex:1 1 420px}footer nav{all:unset;display:flex;gap:24px}
-.prose{max-width:820px}.prose h1{font-size:clamp(38px,5vw,64px);line-height:1.05;font-weight:600;font-stretch:100%;margin-bottom:24px}.prose h2{font-size:27px;margin-top:48px}.prose>p,.prose li{margin-top:12px}.prose blockquote{margin:24px 0;padding:22px 26px;background:var(--buff)}.prose td{text-align:left;vertical-align:top;font-weight:400!important;padding:12px 16px 12px 0}.prose th{text-align:left}.table-scroll{overflow-x:auto}.table-scroll table{min-width:560px;font-size:16px}
-#red{position:fixed;inset:0;background:#e00000;mix-blend-mode:multiply;pointer-events:none;z-index:20;display:none}.night #red{display:block}.night{--mag:var(--ink)}.night .light{background:#000}
+.prose{max-width:820px}.prose h1{font-size:clamp(38px,5vw,64px);line-height:1.05;font-weight:600;font-stretch:100%;margin-bottom:24px}.prose h2{font-size:27px;margin-top:48px}.prose>p,.prose li{margin-top:12px}.prose blockquote{margin:24px 0;padding:22px 26px;background:var(--pale)}.prose td{text-align:left;vertical-align:top;font-weight:400!important;padding:12px 16px 12px 0}.prose th{text-align:left}.table-scroll{overflow-x:auto}.table-scroll table{min-width:560px;font-size:16px}
+#red{position:fixed;inset:0;background:#e00000;mix-blend-mode:multiply;pointer-events:none;z-index:20;display:none}.night #red{display:block}.night{--mag:var(--ink)}.night .light,.night .deep .light{background:#000;color:#fff!important}
 #mock{background:var(--ink);color:#fff;text-align:center;font-size:15px;padding:7px 16px}
 .crop{display:none}:focus-visible{outline:3px solid #0b5cad;outline-offset:3px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.light i{animation:none;background:#7dffab}}
 @media(max-width:900px){nav{white-space:nowrap;font-size:16px;gap:16px;padding:0 20px;min-height:58px}nav .o{display:none}#sheet{height:auto;overflow:visible;display:flex;flex-direction:column}#big{display:none}
-.crop{display:block;width:100%;height:auto}.n{position:static;width:auto;padding:44px 20px}.onland{background:var(--buff)}#t{padding:44px 20px 40px}#t h1 b{font-size:21vw}#t h1 b+b{font-size:9.2vw}
-.ph{background:var(--buff);padding-top:0!important}.ph img{width:250px;margin:auto}.photo{background:var(--buff);padding-top:0!important}
+.crop{display:block;width:100%;height:auto}.n{position:static;width:auto;padding:44px 20px}.crop{border-block:1.5px solid var(--ink)}#leave,.ph{background:var(--deep);color:#fff}#week{background:var(--pale)}#t{padding:44px 20px 40px}#t h1 b{font-size:21vw}#t h1 b+b{font-size:9.2vw}
+.ph{padding-top:0!important}.ph img{width:250px;margin:auto}
 .three,.two,#caution div{grid-template-columns:minmax(0,1fr);gap:36px}#caution div{gap:4px}td,th{padding:9px 3px}table{font-size:16px}h2{font-size:32px}}
 </style></head><body>
 <div id="mock">Mock-up. The Google Play buttons aren't connected yet.</div>
@@ -47,15 +47,15 @@ footer{border-top:1.5px solid}footer .wrap{padding-block:44px;display:flex;gap:1
 <div class="n ph" style="--x:1190;--y:2385;--w:250"><img class="phone" src="../../assets/img/app-passage.webp" alt="The app planning Cowes to Yarmouth: 2 hours 20 minutes leaving at 9, 1 hour 27 minutes leaving at noon."></div>
 <svg class="crop" viewBox="120 2440 760 640" aria-hidden="true"><use href="#ch"/></svg>
 <section class="n onland" id="ships" style="--x:60;--y:3650;--w:420"><h2>Give the big ones room</h2><p>The red box off Calshot is a Moving Prohibited Zone, to scale: the water a 300 m ship needs kept clear.</p><p>The app draws it live in the Thorn Channel area. Turn on Underway and you get an advisory alert if you're heading for one.</p></section>
-<section class="n onland" style="--x:1090;--y:3010;--w:560"><h2>The week, hour by hour</h2><p>Tides, wind, gusts, waves and weather for wherever you sail.</p>
+<section class="n onland" id="week" style="--x:1090;--y:3010;--w:560"><h2>The week, hour by hour</h2><p>Tides, wind, gusts, waves and weather for wherever you sail.</p>
 <table><thead><tr><th>Saturday</th><th>09</th><th>10</th><th>11</th><th>12</th><th>13</th></tr></thead><tbody><tr><td>Wind, kn</td><td>11</td><td>12</td><td>12</td><td>12</td><td>13</td></tr><tr><td>Waves, m</td><td>0.2</td><td>0.2</td><td>0.2</td><td>0.2</td><td>0.2</td></tr><tr><td>Tide, m</td><td>3.3</td><td>4.1</td><td class="hi">4.3</td><td>4.2</td><td class="hi">4.3</td></tr></tbody></table><p class="small">Example figures.</p></section>
 <svg class="crop" viewBox="700 3780 1000 720" aria-hidden="true"><use href="#ch"/></svg></div>
 <section class="wrap three"><div><h3>Works without signal</h3><p>Open it once with a connection and it keeps the week's forecast. Streams, buoys and passages are worked out on the phone. Live ships do need signal.</p></div><div><h3>Steer by what you can see</h3><p>Each leg gives a buoy or landmark to head for, and the course to steer once the tide has had its say.</p></div><div><h3>Red at night</h3><p>Night mode turns the whole app red, to protect your night vision. Try <b>Red light</b> at the top of this page.</p></div></section>
 <section class="wrap mag" id="caution"><div><h2>An aid, not a navigator</h2><p>High water at Southampton can be up to about 50 minutes out. Depths are averages, and bars move. Ships can be minutes old, and some don't show at all. Use it beside your chart, keep a proper lookout and monitor VHF 12.</p></div></section>
-<section class="buff" id="get"><div class="wrap two"><div><h2>Free on Google Play</h2><p>Install it, open it, go sailing. There are no ads, no account and nothing to fill in. Add your draft if you want to know about shallow water.</p></div>
+<section class="deep" id="get"><div class="wrap two"><div><h2>Free on Google Play</h2><p>Install it, open it, go sailing. There are no ads, no account and nothing to fill in. Add your draft if you want to know about shallow water.</p></div>
 <div style="align-self:center"><a class="light play" href="#play" style="margin-top:0"><i></i>Get it on Google Play</a><p style="margin-top:18px">For phones running Android 8 or newer.</p></div></div></section>
 <section class="wrap two"><img src="../../assets/img/paul.jpg" alt="Paul on the stern of a yacht on the Solent with a mug of tea." style="width:100%;max-height:560px;object-fit:cover"><div style="align-self:center"><h2>Hello, I'm Paul</h2><p>I made this for my own days on the water, to replace the wind app and the tide app I kept swapping between. You're welcome to it. If something's wrong, tell me and I'll fix it.</p><p><a href="mailto:hello@solentcompanion.com">hello@solentcompanion.com</a></p></div></section>
-<section class="wrap" id="questions" style="padding-top:0"><h2>Questions</h2><!--FAQ--></section></main>
+<section class="pale" id="questions"><div class="wrap"><h2>Questions</h2><!--FAQ--></div></section></main>
 <main id="privacy" class="wrap prose" hidden><!--PRIVACY--></main>
 <footer><div class="wrap"><p>Not for navigation. Depths: EMODnet. Buoys: © OpenStreetMap contributors. Tides and ships in the app: Open Waters. Wind: Met Office, through Open-Meteo.</p><nav><a href="#privacy">Privacy</a><a href="#questions">Questions</a></nav></div></footer><div id="toast" role="status" hidden>On the real site, this opens Google Play.</div><div id="red"></div>
 <script>{

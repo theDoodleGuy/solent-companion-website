@@ -29,12 +29,12 @@ ruler border, compass rose, dividers and most of the buoys and soundings.
 | Red box off Calshot | An MPZ at true scale round a 300 m ship |
 | Green buoy button | Opens Google Play. Flashes Fl.G.5s, and says so |
 | Magenta | Only for the caution, as on a chart |
-| Below the chart | Plain white and buff: Google Play, Paul, questions |
+| Below the chart | Deep blue, white and pale blue: Google Play, Paul, questions |
 | Red light | Turns the page red, as the app does at night |
 
 ## Rules that keep it from slipping back
 
-- Colours are the chart's, kept pale. No brand blue.
+- Sand is only ever land on the chart. Sections between are deep water blue, white or pale blue, never two the same in a row.
 - Two typefaces: Archivo, and a pencil hand for two short notes at most.
 - If something's added to the chart, take something else off.
 - Every buoy, depth and time is real, or marked as an example.

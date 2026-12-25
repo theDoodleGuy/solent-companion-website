@@ -25,7 +25,7 @@ for q, w in zip(pts, V["wp"]):
         a, b = {"NORTH": "uu", "SOUTH": "dd", "EAST": "ud", "WEST": "du"}[c]
         t = lambda k, y0: f"M-4 {y0}h8l-4 -7z" if k == "u" else f"M-4 {y0-7}h8l-4 7z"
         shape = f'<path d="M-4 0L-2 -16H2L4 0Z" fill="#f2c200"/><path d="{t(a,-27)}{t(b,-18)}" fill="{INK}"/>'
-    n = m["name"].title() if m["name"].isupper() else m["name"]
+    n = (m["name"].title() if m["name"].isupper() else m["name"]).replace("Gunard", "Gurnard")
     buoys += f'<g transform="translate({x:.0f} {y:.0f})">{shape}<text x="16" y="1">{n}</text></g>'
 
 near = lambda x, y, ps, r: any(math.hypot(x - a, y - b) < r for a, b in ps)
@@ -39,7 +39,7 @@ line = "M" + "L".join("%.0f %.0f" % q for q in pts)
 hand = lambda x, y, t, r=0, s=46: f'<text transform="translate({x} {y}) rotate({r})" font-size="{s}">{t}</text>'
 L = 300 / 111320 * KY * 1.15
 hull = f'<g transform="translate({sx:.0f} {sy:.0f}) rotate({ship["cog"]-90})"><path d="M0 {-L:.1f}q4.5 6 4.5 11V2H-4.5V{-L+11:.1f}q0 -5 4.5 -11Z" fill="{INK}"/></g>'
-names = [(50.7985, -1.090, "Portsmouth"), (50.7480, -1.297, "Cowes"), (50.7265, -1.163, "Ryde"), (50.6985, -1.518, "Yarmouth"), (50.7680, -1.536, "Lymington"), (50.7936, -0.9897, "Hayling")]
+names = [(50.7985, -1.090, "Portsmouth"), (50.7450, -1.309, "Cowes"), (50.7265, -1.163, "Ryde"), (50.6985, -1.518, "Yarmouth"), (50.7680, -1.536, "Lymington"), (50.7936, -0.9897, "Hayling")]
 nm = "".join(f'<text x="{p(a,b)[0]:.0f}" y="{p(a,b)[1]:.0f}">{t}</text>' for a, b, t in names)
 north = f'<g transform="translate(1500 1250)" fill="none" stroke="{INK}" stroke-width="2"><circle r="58"/><path d="M58 0H-100"/><path d="M-100 0l34 -12v24z" fill="{INK}"/><text x="-122" y="9" text-anchor="end" font-size="26" stroke="none">N</text></g>'
 chart = f'''<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="ch"><rect width="{W}" height="{H}" fill="#fff"/><path d="{region(smooth, 10)}" fill="#e6f3f9"/><path d="{region(smooth, 5)}" fill="#c6e3f1"/><path d="{region(smooth, 0)}" fill="#cfdcc0"/>
