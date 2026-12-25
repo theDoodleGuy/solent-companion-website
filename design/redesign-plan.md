@@ -27,9 +27,9 @@ ruler border, compass rose, dividers and most of the buoys and soundings.
 | Pencil line and a small boat | A real passage, 31 miles. The boat sails it as you scroll |
 | Land | Where the words go |
 | Red box off Calshot | An MPZ at true scale round a 300 m ship |
-| Green buoy button | Get the app. Flashes Fl.G.5s, and says so |
+| Green buoy button | Opens Google Play. Flashes Fl.G.5s, and says so |
 | Magenta | Only for the caution, as on a chart |
-| Below the chart | Plain white and buff: the form, Paul, questions |
+| Below the chart | Plain white and buff: Google Play, Paul, questions |
 | Red light | Turns the page red, as the app does at night |
 
 ## Rules that keep it from slipping back
@@ -46,8 +46,9 @@ To rebuild the mock-up: `python3 words.py && python3 build.py <app repo>`. Edit 
 
 1. Settle the wording with the owner.
 2. Real screenshots from the owner's phone in place of the drawn one.
-3. The working form, its error messages, keyboard use, screen readers, reduced motion, and zoomed text.
-4. The privacy, thanks and link-preview pages in the same style.
+3. The Google Play link, once the app is listed. The sign-up form, thank-you page and Cloudflare Worker go (owner,
+   25 December). Keyboard use, screen readers, reduced motion, and zoomed text.
+4. The privacy page and link preview in the same style.
 5. Speed: the chart is about 290 KB before compression. Test on an ordinary phone.
 6. Fonts come from our own site, so the privacy promise holds. Reword "no web fonts" if it's said anywhere.
 7. Credits for EMODnet and OpenStreetMap on the page, as their licences ask.
