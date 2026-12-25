@@ -73,14 +73,3 @@ def soundings():
                 out.append((x, y, f'<text x="{x:.0f}" y="{y:.0f}"{und}>{w}{sub}</text>'))
     return out
 
-
-if __name__ == "__main__":
-    V = json.loads((HERE / "voyage.json").read_text())
-    svg = {"land": region(coast, .5), "dries": region(smooth, 0), "five": region(smooth, 5), "ten": region(smooth, 10)}
-    print({k: len(v) for k, v in svg.items()})
-    for w, t in zip(V["wp"], [V["best"]["start"]] + [l["end"] for l in V["best"]["legs"]]):
-        print(t, w.get("mark"), w.get("sight"), [round(v) for v in XY(*w["at"])])
-    print(V["nm"], V["best"]["min"], V["now"] and V["now"]["min"])
-    snd = "".join(s for *_, s in soundings())
-    (HERE / "parts.json").write_text(json.dumps({**svg, "snd": snd}))
-    (HERE / "base.html").write_text(f'<body style="margin:0"><svg width="{W}" height="{H}" style="background:#fff"><path d="{svg["ten"]}" fill="#D9ECF6"/><path d="{svg["five"]}" fill="#A9D3EA"/><path d="{svg["dries"]}" fill="#A8C49A"/><path d="{svg["land"]}" fill="#EFCF86" stroke="#222"/><g font-size="13" font-family="Archivo" text-anchor="middle">{snd}</g></svg>')

@@ -1,4 +1,5 @@
-"""Builds the redesign mock-up: python3 build.py <app repo>. Reads voyage.json, which the app's planner worked out."""
+"""Draws the chart into index.html, between its chart:start and chart:end marks: python3 build.py <app repo>.
+The passage is voyage.json, which the app's own planner worked out. Needs numpy."""
 import json, math, sys
 from pathlib import Path
 from chart import APP, HERE, W, H, XY, region, soundings, coast, smooth, KY
@@ -49,6 +50,8 @@ chart = f'''<svg width="0" height="0" style="position:absolute" aria-hidden="tru
 <path d="{line}" fill="none" stroke="#3a3a44" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" id="track"/>
 <g class="hand">{hand(470, 500, "off we go, 10:00", -5)}{hand(1130, 4110, "Hurst! goes like a train", 38, 44)}</g></g></defs></svg>'''
 
-HTML = (HERE / "page.html").read_text().replace("<!--CHART-->", chart).replace("/*TRACK*/[]", json.dumps([[round(x), round(y)] for x, y in pts]))
-(HERE / "index.html").write_text(HTML)
-print(len(HTML) // 1024, "KB; ship at", round(sx), round(sy), "; soundings", len(kept), "; buoys", len(at))
+PAGE = HERE.parent.parent / "index.html"
+page = PAGE.read_text()
+start, end = page.index("-->", page.index("<!-- chart:start")) + 3, page.index("<!-- chart:end")
+PAGE.write_text(page[:start] + "\n" + chart + "\n" + page[end:])
+print(len(chart) // 1024, "KB; ship at", round(sx), round(sy), "; soundings", len(kept), "; buoys", len(at))

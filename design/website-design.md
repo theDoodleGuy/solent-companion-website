@@ -1,5 +1,8 @@
 # Solent Companion website: design
 
+> **Older plan.** The look, sections and sign-up below were replaced on 25 December 2026 by `redesign-plan.md`. The copy
+> rules still hold.
+
 The plan behind the site, from the product and UX team (Rex, Nova, Pixel, Wren), written from the
 app repo's briefs:
 `documents/competition-and-niche-opportunities.md`, `documents/design-and-development-plan.md`,

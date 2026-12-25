@@ -1,6 +1,6 @@
 # Redesign plan: the page is a chart
 
-25 December 2026. A proposal: the live site hasn't changed. Mock-up: `concept/index.html`.
+25 December 2026. Built the same day; the owner approved the mock-up.
 
 ## The idea
 
@@ -40,15 +40,10 @@ ruler border, compass rose, dividers and most of the buoys and soundings.
 - Every buoy, depth and time is real, or marked as an example.
 - On a phone, pieces of the chart sit between the words, never under them.
 
-To rebuild the mock-up: `python3 words.py && python3 build.py <app repo>`. Edit `words.html`, not `index.html`.
+To redraw the chart: `python3 design/chart/build.py <app repo>`. It fits between two marks in `index.html`.
 
-## To build it (if the owner says yes)
+## Still to do
 
-1. Settle the wording with the owner.
-2. Real screenshots from the owner's phone in place of the drawn one.
-3. The Google Play link, once the app is listed. The sign-up form, thank-you page and Cloudflare Worker go (owner,
-   25 December). Keyboard use, screen readers, reduced motion, and zoomed text.
-4. The privacy page and link preview in the same style.
-5. Speed: the chart is about 290 KB before compression. Test on an ordinary phone.
-6. Fonts come from our own site, so the privacy promise holds. Reword "no web fonts" if it's said anywhere.
-7. Credits for EMODnet and OpenStreetMap on the page, as their licences ask.
+1. Real screenshots from the owner's phone or emulator in place of `assets/img/app-passage.webp` (768 by 1600).
+2. The Google Play link, when the app is listed: see the note in `index.html`.
+3. New tide figures, if the work in the app repo's `documents/southampton-high-water.md` improves them.
