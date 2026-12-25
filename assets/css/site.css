@@ -35,11 +35,8 @@ nav a:hover{text-decoration:underline}
 #t h1 b{display:block;font-weight:560;font-stretch:125%;font-size:clamp(56px,8.4vw,150px);line-height:.95;letter-spacing:-.01em}
 #t h1 b+b{font-size:clamp(25px,3.7vw,66px);font-weight:400;margin-top:.12em}
 #t p{font-size:clamp(19px,1.6vw,25px);line-height:1.45;margin-top:1.3em;max-width:27em}
-.light{display:inline-flex;align-items:center;gap:14px;min-height:58px;margin-top:28px;padding:10px 30px 10px 24px;background:var(--green);color:#fff!important;font:650 21px Archivo,sans-serif;font-stretch:90%;text-decoration:none;border:0;clip-path:polygon(0 0,100% 0,calc(100% - 13px) 100%,13px 100%);cursor:pointer}
-.light:hover{background:#0c5a2d}
-.light i{width:14px;height:14px;border-radius:50%;background:#0a4522;animation:fl 5s infinite}
-@keyframes fl{0%,14%{background:#d5ffe2;box-shadow:0 0 0 5px #7dffab66}
-20%,100%{background:#0a4522;box-shadow:none}}
+.button{display:inline-block;margin-top:28px;padding:15px 30px;background:var(--green);color:#fff!important;font:650 20px/1.4 Archivo,sans-serif;text-decoration:none;border-radius:8px}
+.button:hover{background:#0c5a2d}
 .phone{display:block;width:100%;filter:drop-shadow(0 14px 22px #0004)}
 table{border-collapse:collapse;width:100%;margin-top:18px}
 td,th{padding:9px 6px;text-align:center;font-weight:400;border-top:1px solid #1d2a3555}
@@ -50,8 +47,8 @@ thead th{border:0;font-weight:600}
 .wrap{max-width:1240px;margin:auto;padding:clamp(60px,8vw,120px) max(24px,3vw)}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px}
 .deep{background:var(--deep);color:#fff}
-.deep .light{background:#fff;color:var(--green)!important}
-.deep .light:hover{background:#dff3e6}
+.deep .button{background:#fff;color:var(--green)!important}
+.deep .button:hover{background:#dff3e6}
 .pale{background:var(--pale)}
 .two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(40px,7vw,110px)}
 .mag{color:var(--mag)}
@@ -81,11 +78,10 @@ footer nav{all:unset;display:flex;gap:24px}
 #red{position:fixed;inset:0;background:#e00000;mix-blend-mode:multiply;pointer-events:none;z-index:20;display:none}
 .night #red{display:block}
 .night{--mag:var(--ink)}
-.night .light,.night .deep .light{background:#000;color:#fff!important}
+.night .button,.night .deep .button{background:#000;color:#fff!important}
 .crop{display:none}
 :focus-visible{outline:3px solid #0b5cad;outline-offset:3px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
-.light i{animation:none;background:#7dffab}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:900px){nav{white-space:nowrap;font-size:16px;gap:16px;padding:0 20px;min-height:58px}
 nav .o{display:none}
 #sheet{height:auto;overflow:visible;display:flex;flex-direction:column}

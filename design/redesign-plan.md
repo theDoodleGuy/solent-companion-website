@@ -27,7 +27,7 @@ ruler border, compass rose, dividers and most of the buoys and soundings.
 | Pencil line and a small boat | A real passage, 31 miles. The boat sails it as you scroll |
 | Land | Where the words go |
 | Red box off Calshot | An MPZ at true scale round a 300 m ship |
-| Green buoy button | Opens Google Play. Its light flashes every 5 seconds, with no label: nobody new to sailing knew what "Fl.G.5s" meant |
+| Green button | Get the app. Plain, with rounded corners: the owner hated the buoy shape and its label |
 | Magenta | Only for the caution, as on a chart |
 | Below the chart | Deep blue, white and pale blue: Google Play, Paul, questions |
 | Red light | Turns the page red, as the app does at night |
