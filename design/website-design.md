@@ -90,8 +90,9 @@ flowchart TD
 
 ### Getting the app
 
-It isn't on Google Play. The form (sent by the Worker in `worker/join-form.js`) emails the owner, who sends
-the install link when there is one. The page gives no date. **Owner:** decide how people will install it.
+It's going on Google Play, starting with a closed test (`documents/google-play.md` in the app repo). Until it's
+public, the form (sent by the Worker in `worker/join-form.js`) emails the owner, who adds each person to the test and
+sends the install link. The page gives no date. Once it's public, swap the form for a Google Play button.
 
 ---
 
