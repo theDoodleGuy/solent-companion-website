@@ -404,7 +404,7 @@ section {
   box-shadow: var(--shadow);
 }
 
-/* The three questions */
+/* Three short cards */
 
 .questions {
   display: grid;
@@ -497,107 +497,6 @@ section {
 
 figure {
   margin: 0;
-}
-
-.working {
-  font-variant-numeric: tabular-nums;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: var(--s5);
-  font-size: 16px;
-}
-
-.working table {
-  width: 100%;
-  border-collapse: collapse;
-}
-
-.working td {
-  padding: var(--s1) 0;
-  vertical-align: top;
-}
-
-.working td.n {
-  text-align: right;
-  white-space: nowrap;
-  padding: var(--s1) var(--s3);
-  font-weight: 600;
-}
-
-.working td.src {
-  color: var(--text-muted);
-  font-size: 14px;
-}
-
-.working tr.total td {
-  border-top: 2px solid var(--text);
-  padding-top: var(--s2);
-  font-weight: 700;
-}
-
-.working .verdict {
-  margin: var(--s3) 0 0;
-  display: flex;
-  align-items: center;
-  gap: var(--s2);
-  color: var(--ok);
-  font-weight: 650;
-}
-
-.chip {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--s1);
-  font-size: 14px;
-  font-weight: 600;
-  padding: 2px var(--s2);
-  border-radius: var(--radius-chip);
-  border: 1px solid currentColor;
-}
-
-.chip.advisory {
-  color: var(--alert);
-}
-
-/* Night and privacy */
-
-.pair {
-  display: grid;
-  gap: var(--s5);
-}
-
-@media (min-width: 800px) {
-  .pair {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
-.panel {
-  border-radius: var(--radius);
-  padding: var(--s6);
-  border: 1px solid var(--line);
-  background: var(--surface);
-}
-
-.panel.night {
-  background: var(--night-bg);
-  border-color: var(--night-dim);
-  color: var(--night-fg);
-}
-
-.panel.night h3 {
-  color: var(--night-fg);
-}
-
-.panel.night p {
-  color: var(--night-text);
-}
-
-.panel .icon {
-  width: 40px;
-  height: 40px;
-  margin-bottom: var(--s4);
 }
 
 /* What it isn't */
@@ -1253,4 +1152,38 @@ figure {
   color: var(--text-muted);
   font-size: 15px;
   margin-top: var(--s4);
+}
+
+/* Pictures of the app: whole phones, and single cards from a screen */
+
+.app-phone {
+  width: 100%;
+  max-width: 300px;
+  margin: 0 auto;
+  filter: drop-shadow(0 10px 20px rgb(11 29 42 / 0.22));
+}
+
+.app-card {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+
+.example {
+  border-left: 4px solid var(--brass);
+  padding-left: var(--s4);
+}
+
+.art-note {
+  border-top: 1px solid var(--line);
+  padding-top: var(--s5);
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .app-phone {
+    max-width: 250px;
+  }
 }

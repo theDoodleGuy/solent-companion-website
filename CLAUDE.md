@@ -12,6 +12,7 @@ Plain static HTML/CSS for GitHub Pages; keep it that way unless the owner asks o
   margin, draft, Underway). Every claim must match the shipped app.
 - No cookies, analytics, web fonts or third-party scripts: the privacy page says so.
 - Colours are CSS custom properties in `assets/css/site.css`, matching the app's design tokens.
-- Owner to-dos are listed in `README.md` ("Before it goes live"); placeholders are marked `OWNER`
-  or in `[square brackets]`.
+- `main` is the live site. Work on a branch and merge only when the owner says so.
+- The app has no server, no notices feed and doesn't use UKHO tides. Check the app repo's `CLAUDE.md` before
+  describing a feature.
 - The owner is not a software engineer: explain in plain English and keep instructions click-by-click.

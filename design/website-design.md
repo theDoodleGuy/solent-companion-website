@@ -6,9 +6,9 @@ app repo's briefs:
 `documents/privacy-policy-draft.md` and `documents/release-and-play-console.md` in
 [solent-companion-](https://github.com/theDoodleGuy/solent-companion-).
 
-Date: 2026-10-19, revised 2026-12-24. Items marked **Owner** need a decision or a detail from you.
+Date: 2026-10-19, rewritten 2026-12-25 for the app as it is now. Items marked **Owner** need a decision or a detail from you.
 
-**Owner's aim (24 Dec 2026):** the app is not being sold and there is no marketing plan. It stays
+**Owner's aim (24 and 25 Dec 2026):** the app is not being sold and there is no marketing plan. It stays
 free, simple and useful, and the site's job is to let sailors find it, trust it and get it. If
 enough people use it, any extra value worth paying for can be worked out later.
 
@@ -18,11 +18,8 @@ enough people use it, any extra value worth paying for can be worked out later.
 
 ### Objective
 
-Get **20 Solent sailors into the closed test** before the season, then turn the site into the
-app's home page when it reaches Google Play (target: before Easter 2027).
-
-Why 20: Google needs at least 12 testers opted in for 14 days in a row before a personal account
-can apply for production. Twenty means losing a few doesn't restart the clock.
+Get Solent sailors using a free app. The page shows what the app does for a day's sailing, in the order
+the day happens, then takes an email so we can send it.
 
 ### The site's three jobs, in order
 
@@ -32,22 +29,10 @@ can apply for production. Twenty means losing a few doesn't restart the clock.
 3. **Earn trust** with sailors who will be sceptical of a new app touching their safety at sea:
    be specific about the Solent, say plainly what the app does not do, and show the working.
 
-### Audience (from the research)
+### Audience
 
-| Persona | What they need to see on the page |
-|---|---|
-| **Weekend Owner** (primary) | That it knows *their* water: Thorn Channel MPZ, Bramble Bank, Red Jets, VHF 12. That it sits alongside the chart app they already use. |
-| **New Skipper** (primary) | That it shows the working: charted depth + height of tide − draft, the Day Skipper sum they learned. |
-| **Charterer** (secondary) | A fast read on local hazards in an unfamiliar boat. |
-
-Not for this site yet: racing crews, commercial skippers, Channel crossers.
-
-### Positioning
-
-> **The local knowledge your chart app doesn't have.**
-
-A companion that works alongside savvy navvy, Navionics or paper charts, not a rival to them.
-We never name competitors on the site; we describe the gap.
+Anyone who sails the Solent: owners, new skippers and charterers. They already juggle a wind app, a tide
+app and an almanac, so the page has to show that this one saves them time.
 
 ### How we'll know it's working
 
@@ -81,17 +66,16 @@ flowchart TD
 
 ### Home page, top to bottom
 
-| # | Section | Job | Answers the visitor's question |
-|---|---|---|---|
-| 1 | **Header** | Name and one action | "Where am I?" |
-| 2 | **Hero** | Positioning, who it's for, the main action, an app illustration | "What is this, and is it for me?" |
-| 3 | **The three questions** | The problem in sailors' words: ships, notices, water | "Does it understand my problem?" |
-| 4 | **Features** (four rows, alternating) | Ships and MPZ; tide gates with the working shown; notices on the map; Underway alerts | "What does it actually do?" |
-| 5 | **Night mode and privacy strip** | Two short promises | "Will it ruin my night vision? Does it track me?" |
-| 6 | **What it isn't** | The disclaimer, up front | "Can I trust it?" (Answer: trust it as an aid only.) |
-| 7 | **Join the closed test** | What testers do, what they get, the sign-up action | "How do I get it?" |
-| 8 | **FAQ** | iPhone? Cost? Which chart app? Data? | The objections left over |
-| 9 | **Footer** | Privacy, disclaimer, contact, data credits | "Who's behind it?" |
+| # | Section | What it answers |
+|---|---|---|
+| 1 | **Hero** | What is it, and is it free? |
+| 2 | **At a glance** | Nothing to set up; only the Solent; your position stays on your phone |
+| 3 | **What it does** | Today, passage and best start, steering by eye, wind and tide on the map, ships, Underway |
+| 4 | **Three cards** | Bars and Hurst, no signal, night mode |
+| 5 | **Who made this** | Paul, in his own voice |
+| 6 | **The limits** | Measured accuracy and what not to rely on |
+| 7 | **Get the app** | How to get it before it's on Google Play, and the form |
+| 8 | **Questions** | Cost, chart apps, signal, data, trust, location |
 
 ### Interaction rules
 
@@ -104,16 +88,10 @@ flowchart TD
 - Accessibility: WCAG 2.2 AA contrast, visible focus rings, a "Skip to content" link, 44 px
   minimum tap targets, respects `prefers-reduced-motion` and `prefers-color-scheme`.
 
-### Sign-up flow (closed test)
+### Getting the app
 
-1. Visitor taps **Join the closed test**.
-2. Their mail app opens with a prefilled subject and a short template (Google account email,
-   phone model, where they sail, boat type).
-3. Owner adds them to the Play Console tester list and replies with the opt-in link.
-
-**Owner:** a mailto link is the simplest start and needs no service. If you'd rather not show your
-email, use a Google Form and paste its link in place of the mailto (one line in `index.html`,
-marked `OWNER`). Either way, update the privacy page's sign-up section to match.
+It isn't on Google Play. The form (sent by the Worker in `worker/join-form.js`) emails the owner, who sends
+the install link when there is one. The page gives no date. **Owner:** decide how people will install it.
 
 ---
 
@@ -134,13 +112,11 @@ same words. Plain and factual: the site describes the app, it doesn't sell it.
 
 ### Headline and supporting lines
 
-- **H1:** The local knowledge your chart app doesn't have.
-- **Sub:** Big ships and their Moving Prohibited Zones, tide gates and local notices for the
-  Solent, in one free Android app that sits alongside the chart app you already use.
-- **Primary action:** Join the closed test
-- **Note under the action:** Android only. Free, no account, no ads.
-
-The full copy is in `index.html` and `privacy.html`; those files are the copy deck.
+- **H1:** One free app for a day on the Solent.
+- **Main action:** Get the app.
+- Say "free" about today. Don't promise "free forever".
+- Figures come from the app repo: `documents/qa-report-sailor-test-2026-12-24.md` and `CLAUDE.md`. If the
+  app changes, change them here.
 
 ### SEO metadata
 
@@ -186,13 +162,11 @@ All text pairs meet 4.5:1; large headings meet 3:1 at minimum, and most meet 7:1
 
 ### Imagery
 
-- Until real screenshots exist (they need a MapTiler key), the site uses **SVG illustrations in
-  the app's own map symbology**: a hull icon with its MPZ box and dashed padding, tide-gate
-  shapes (circle and check, triangle and exclamation, square and question mark), a dashed notice
-  polygon, and the red-on-black night palette.
-- **Owner, later:** swap in real phone screenshots (Play listing ones work). Keep the alt text.
-- Logo: the app's placeholder mark (sail over waves) on primary blue, as `assets/img/icon.svg`.
-  Replace it when the final icon is designed.
+- `design/screens/draw.py` draws the app's screens. The coast, buoys, tidal streams, passage, MPZ and ship
+  tracks are the app's own results (`passage-example.json`, Cowes to Yarmouth on 5 June 2027 with a 12 kn
+  north-westerly). The weather, tide times and ship names are made up, and the page says so.
+- To redraw: `python3 draw.py <app repo>`, `node shoot.js`, `python3 save.py`.
+- **Owner, later:** real screenshots can replace `assets/img/app-*.webp` at the same size (768 by 1600).
 
 ---
 

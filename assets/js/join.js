@@ -24,7 +24,7 @@
 
   function emailProblem(raw) {
     var v = raw.trim();
-    if (!v) return "We need an email to add you to the test list.";
+    if (!v) return "We need an email to send you the app.";
     if (!/^[^\s@]+@[^\s@]+$/.test(v)) return "That email doesn't look quite right. It should look like name@example.com.";
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return "That email looks unfinished. Did you mean " + v + ".com?";
     return "";
@@ -59,7 +59,7 @@
         if (result.ok) {
           form.reset();
           form.hidden = true;
-          show("You're on the test list. We'll email you when the closed test opens on Google Play, with your install link. We don't have a date yet, so it could be days or weeks. Nothing to do until then. If you hear nothing, check spam or write to hello@solentcompanion.com.", false);
+          show("You're on the list. We'll email you a link when the app is ready to install. We don't have a date yet, and there's nothing to do until then. If you hear nothing, check spam or write to hello@solentcompanion.com.", false);
         } else {
           throw new Error(result.data && result.data.error ? result.data.error : "failed");
         }
