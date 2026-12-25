@@ -239,7 +239,7 @@ turn = lambda n, t, h, c="": f'<div class="row" style="padding:3px 0;{c}"><span 
 phone("today", f'''<div class="pad"><div class="row"><span class="t1 sp">Southampton</span><span class="b">Change place</span></div>
 <div class="chips"><b class="on">Today</b><b>Sun 6</b><b>Mon 7</b><b>Tue 8</b><b>Wed 9</b></div><div class="m s">All times are UK time (BST)</div>
 <div class="now"><div class="t2">Now</div><div><div class="m s">Wind</div><div class="fig">NW 11 kn</div><div class="s" style="white-space:nowrap;font-size:12.5px">Force 4, gusts 15 kn</div></div><div><div class="m s">Tide</div><div class="fig">{tide(9):.1f} m</div><div class="s">Rising</div></div><div><div class="m s">Waves</div><div class="fig">0.2 m</div><div class="s">From NW</div></div></div>
-<div class="t2">Tides</div>{turn("Low water", "04:54", "1.0", f"color:{MUTED}")}{turn("High water (double)", "about 11:05 and 13:20", "4.3")}{turn("Low water", "17:18", "1.1")}
+<div class="t2">Tides</div>{turn("Low tide", "04:54", "1.0", f"color:{MUTED}")}{turn("High tide (double)", "about 11:05 and 13:20", "4.3")}{turn("Low tide", "17:18", "1.1")}
 <div style="margin:6px 0 10px">{chart}</div><div class="t2" style="margin-bottom:4px">Hour by hour</div>{table}</div>''', "today")
 
 # --- Map: wind and tide ---------------------------------------------------------------------------
@@ -282,11 +282,11 @@ hm = lambda m: f"{m // 60} h {m % 60} min"
 nowt, best = EX["now"], EX["best"]
 card = lambda title, t, on, when: (f'<div class="card {"on" if on else ""}"><div class="m s" style="font-weight:600">{title}</div><div class="t1" style="font-size:22px">{when}</div><div class="t2" style="font-size:16px;margin-bottom:5px">{hm(t["min"])}</div>'
     f'<div class="row s" style="gap:6px;margin-bottom:3px">{sym("tide", 0 if t["help"] > 0 else 180, 22)}{abs(t["help"]):.1f} kn {"with you" if t["help"] > 0 else "against"}</div><div class="row s" style="gap:6px">{sym("wind", 135, 22)}Wind 12 kn</div></div>')
-phone("passage", f'''<div class="row" style="padding:4px 14px 10px"><span style="transform:translateY(2px)">{icon("ic_day_back", 24, INK)}</span><span class="t2 sp">Plan a passage</span><span class="b">Clear</span></div>{pm}
+phone("passage", f'''<div class="row" style="padding:4px 14px 10px"><span style="transform:translateY(2px)">{icon("ic_day_back", 24, INK)}</span><span class="t2 sp">Plan a route</span><span class="b">Clear</span></div>{pm}
 <div class="pad" style="padding-top:12px"><div class="row"><div class="sp"><div class="end"><span class="m">From</span><b style="font-weight:600">Cowes</b></div><div class="end"><span class="m">To</span><b style="font-weight:600">Yarmouth</b></div></div>{icon("ic_swap", 24, BLUE)}</div>
 <div class="row" style="gap:8px;align-items:stretch;margin:4px 0 10px">{card("Start now", nowt, False, nowt["start"])}{card("Best start", best, True, best["start"])}</div>
 <div class="b" style="margin-bottom:12px">Best start on other days</div><div style="font-size:23px;font-weight:600">{EX["nm"]:.1f} nm, {hm(best["min"])}</div><div class="t2" style="font-size:16px">Arrive {best["end"]} BST</div>
-<div class="m s" style="margin-top:6px">Advisory. Depths are averages over about 100 m (EMODnet), so rocks and bars can be shallower: check every leg on your chart.</div></div>''', "map")
+<div class="m s" style="margin-top:6px">Advisory. Depths are averages over about 100 m (EMODnet), so rocks and sandbanks can be shallower: check every leg on your chart.</div></div>''', "map")
 
 find = lambda n: next(m for m in MARKS if m["name"] == n)
 KIND = {"PORT": "Port-hand buoy", "NORTH": "North cardinal", "STARBOARD": "Starboard-hand buoy"}
@@ -295,9 +295,9 @@ for i in (2, 3, 4):
     w, l, t = EX["wp"][i], EX["legs"][i], best["legs"][i]
     aim = re.match(r"mark=(.*) ahead=(.*) (\S+) astern", l["aim"])
     head = f"Head for {aim[1]}" if aim[1] != "null" else f"{aim[2]} dead ahead"
-    steps += (f'<div style="border-top:1px solid {LINE};padding:12px 0"><div class="row" style="gap:12px"><span class="disc">{i+1}</span><svg width="30" height="38" viewBox="-13 -22 26 32" style="flex:none">{mark(find(w["mark"]), 0, 0, 1)}</svg><div class="sp"><div class="t2" style="font-size:16px">{w["mark"]}</div><div class="m s">{KIND[w["kind"].split()[1]]}, {w["light"]}</div><div class="s">Leave it to {"port" if w["port"] else "starboard"}</div></div><b style="font-weight:600;font-size:16px">{best["legs"][i-1]["end"]}</b></div>'
-              f'<div style="margin:10px 0 0 42px"><div class="t2" style="font-size:16px">{head}</div><div class="row s" style="gap:14px;margin-top:3px"><b style="font-weight:600;font-size:15px">{l["M"]:03.0f}° M</b><span class="m">{l["T"]:03.0f}° T</span><span>{l["nm"]:.1f} nm</span></div>'
-              f'<div class="row s" style="gap:6px;margin-top:4px">{sym("tide", (t["to"] - l["T"]) % 360, 20)}Tide {t["stream"]:.1f} kn<span style="margin-left:8px">Steer {t["steerM"]:03.0f}° M for the tide</span></div></div></div>')
+    steps += (f'<div style="border-top:1px solid {LINE};padding:12px 0"><div class="row" style="gap:12px"><span class="disc">{i+1}</span><svg width="30" height="38" viewBox="-13 -22 26 32" style="flex:none">{mark(find(w["mark"]), 0, 0, 1)}</svg><div class="sp"><div class="t2" style="font-size:16px">{w["mark"]}</div><div class="m s">{KIND[w["kind"].split()[1]]}, {w["light"]}</div><div class="s">Keep it to {"port" if w["port"] else "starboard"}</div></div><b style="font-weight:600;font-size:16px">{best["legs"][i-1]["end"]}</b></div>'
+              f'<div style="margin:10px 0 0 42px"><div class="t2" style="font-size:16px">{head}</div><div class="row s" style="gap:14px;margin-top:3px"><b style="font-weight:600;font-size:15px">{l["M"]:03.0f}° by compass</b><span class="m">{l["T"]:03.0f}° true</span><span>{l["nm"]:.1f} nm</span></div>'
+              f'<div class="row s" style="gap:6px;margin-top:4px">{sym("tide", (t["to"] - l["T"]) % 360, 20)}Tide {t["stream"]:.1f} kn<span style="margin-left:8px">Steer {t["steerM"]:03.0f}° by compass, to allow for the tide</span></div></div></div>')
 page("legs", f'<div style="width:380px;background:#fff;border-radius:20px;padding:4px 20px 4px"><div style="margin-top:-1px">{steps}</div></div>', 380, 0)
 
 # --- Ships ----------------------------------------------------------------------------------------
