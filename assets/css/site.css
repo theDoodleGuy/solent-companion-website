@@ -40,7 +40,6 @@ nav a:hover{text-decoration:underline}
 .light i{width:14px;height:14px;border-radius:50%;background:#0a4522;animation:fl 5s infinite}
 @keyframes fl{0%,14%{background:#d5ffe2;box-shadow:0 0 0 5px #7dffab66}
 20%,100%{background:#0a4522;box-shadow:none}}
-.chr{display:block;font-size:16px;font-style:italic;color:var(--mag);margin-top:8px}
 .phone{display:block;width:100%;filter:drop-shadow(0 14px 22px #0004)}
 table{border-collapse:collapse;width:100%;margin-top:18px}
 td,th{padding:9px 6px;text-align:center;font-weight:400;border-top:1px solid #1d2a3555}

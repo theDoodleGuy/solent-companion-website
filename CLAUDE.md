@@ -4,6 +4,8 @@ The website for the Solent Companion Android app (repo `theDoodleGuy/solent-comp
 Plain static HTML/CSS for GitHub Pages; keep it that way unless the owner asks otherwise.
 
 - The design is one long chart: read `design/redesign-plan.md` first. `design/website-design.md` is older; only its copy rules hold.
+- Write for people new to sailing (owner, 25 Dec 2026, who is new to it too): plain words, and explain any sailing term the
+  first time it's used. No in-jokes that need a Day Skipper course.
 - Keep it calm: the owner found the first version busy. If something goes on the chart, take something else off.
 - Owner's aim (24 Dec 2026): no marketing and no selling. The app is free, simple and useful; the
   site helps sailors find it, trust it and get it. Don't add marketing, growth or monetisation work
