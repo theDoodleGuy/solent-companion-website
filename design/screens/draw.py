@@ -284,9 +284,9 @@ card = lambda title, t, on, when: (f'<div class="card {"on" if on else ""}"><div
     f'<div class="row s" style="gap:6px;margin-bottom:3px">{sym("tide", 0 if t["help"] > 0 else 180, 22)}{abs(t["help"]):.1f} kn {"with you" if t["help"] > 0 else "against"}</div><div class="row s" style="gap:6px">{sym("wind", 135, 22)}Wind 12 kn</div></div>')
 phone("passage", f'''<div class="row" style="padding:4px 14px 10px"><span style="transform:translateY(2px)">{icon("ic_day_back", 24, INK)}</span><span class="t2 sp">Plan a route</span><span class="b">Clear</span></div>{pm}
 <div class="pad" style="padding-top:12px"><div class="row"><div class="sp"><div class="end"><span class="m">From</span><b style="font-weight:600">Cowes</b></div><div class="end"><span class="m">To</span><b style="font-weight:600">Yarmouth</b></div></div>{icon("ic_swap", 24, BLUE)}</div>
+<div style="border:2px solid #B25E00;background:#EEF3F7;border-radius:12px;padding:9px 12px;margin:2px 0 10px"><div class="t2" style="font-size:15px;margin-bottom:3px">Advisory: this route doesn't know how deep the water is</div><div class="s">It follows channels, buoys and open water, so it can cross water too shallow for your boat. Check every leg on your chart before you go.</div></div>
 <div class="row" style="gap:8px;align-items:stretch;margin:4px 0 10px">{card("Start now", nowt, False, nowt["start"])}{card("Best start", best, True, best["start"])}</div>
-<div class="b" style="margin-bottom:12px">Best start on other days</div><div style="font-size:23px;font-weight:600">{EX["nm"]:.1f} nm, {hm(best["min"])}</div><div class="t2" style="font-size:16px">Arrive {best["end"]} BST</div>
-<div class="m s" style="margin-top:6px">Advisory. This route follows channels, buoys and open water. It doesn't know how deep the water is: check every leg on your chart.</div></div>''', "map")
+<div class="b" style="margin-bottom:40px">Best start on other days</div><div style="font-size:23px;font-weight:600">{EX["nm"]:.1f} nm, {hm(best["min"])}</div><div class="t2" style="font-size:16px">Arrive {best["end"]} BST</div></div>''', "map")
 
 find = lambda n: next(m for m in MARKS if m["name"] == n)
 KIND = {"PORT": "Port-hand buoy", "NORTH": "North cardinal", "STARBOARD": "Starboard-hand buoy"}

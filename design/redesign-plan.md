@@ -24,7 +24,7 @@ ruler border, compass rose, dividers and most of the buoys and soundings.
 | On the page | What it does |
 |---|---|
 | The chart | Pale, with only the buoys the passage turns at |
-| Pencil line and a small boat | A real passage, 31 miles. The boat sails it as you scroll |
+| Pencil line and a small boat | A route from the public app's planner, 32 miles. The boat sails it as you scroll |
 | Land | Where the words go |
 | Red box off Calshot | An MPZ at true scale round a 300 m ship |
 | Green button | Get the app. Plain, with rounded corners: the owner hated the buoy shape and its label |
@@ -47,5 +47,4 @@ To redraw the chart: `python3 design/chart/build.py <app repo>`. It fits between
 
 1. Real screenshots from the owner's phone or emulator in place of `assets/img/app-passage.webp` (768 by 1600).
 2. The Google Play link, when the app is listed: see the note in `index.html`.
-3. The pencil line, once the app's Chichester route is fixed: redraw it from the public planner (no depths), about 32 miles.
-4. New tide figures, if the work in the app repo's `documents/southampton-high-water.md` improves them.
+3. New tide figures, if the work in the app repo's `documents/southampton-high-water.md` improves them.

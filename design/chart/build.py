@@ -27,7 +27,9 @@ for q, w in zip(pts, V["wp"]):
         t = lambda k, y0: f"M-4 {y0}h8l-4 -7z" if k == "u" else f"M-4 {y0-7}h8l-4 7z"
         shape = f'<path d="M-4 0L-2 -16H2L4 0Z" fill="#f2c200"/><path d="{t(a,-27)}{t(b,-18)}" fill="{INK}"/>'
     n = (m["name"].title() if m["name"].isupper() else m["name"]).replace("Gunard", "Gurnard")
-    buoys += f'<g transform="translate({x:.0f} {y:.0f})">{shape}<text x="16" y="1">{n}</text></g>'
+    # The name goes on the side away from the line; Eastoke's line runs level, so its name goes below.
+    where = 'y="34" text-anchor="middle"' if n == "Eastoke" else 'x="-16" y="1" text-anchor="end"' if q[0] > x else 'x="16" y="1"'
+    buoys += f'<g transform="translate({x:.0f} {y:.0f})">{shape}<text {where}>{n}</text></g>'
 
 line = "M" + "L".join("%.0f %.0f" % q for q in pts)
 hand = lambda x, y, t, r=0, s=46: f'<text transform="translate({x} {y}) rotate({r})" font-size="{s}">{t}</text>'
