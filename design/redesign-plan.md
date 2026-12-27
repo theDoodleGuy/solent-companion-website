@@ -37,7 +37,8 @@ ruler border, compass rose, dividers and most of the buoys and soundings.
 - Sand is only ever land on the chart. Sections between are deep water blue, white or pale blue, never two the same in a row.
 - Two typefaces: Archivo, and a pencil hand for two short notes at most.
 - If something's added to the chart, take something else off.
-- Every buoy, depth and time is real, or marked as an example.
+- No depths on the chart (27 Dec 2026): the public app has none, so numbers here would mislead. Never say a route has enough water.
+- Every buoy and time is real, or marked as an example.
 - On a phone, pieces of the chart sit between the words, never under them.
 
 To redraw the chart: `python3 design/chart/build.py <app repo>`. It fits between two marks in `index.html`.
@@ -46,4 +47,5 @@ To redraw the chart: `python3 design/chart/build.py <app repo>`. It fits between
 
 1. Real screenshots from the owner's phone or emulator in place of `assets/img/app-passage.webp` (768 by 1600).
 2. The Google Play link, when the app is listed: see the note in `index.html`.
-3. New tide figures, if the work in the app repo's `documents/southampton-high-water.md` improves them.
+3. The pencil line, once the app's Chichester route is fixed: redraw it from the public planner (no depths), about 32 miles.
+4. New tide figures, if the work in the app repo's `documents/southampton-high-water.md` improves them.

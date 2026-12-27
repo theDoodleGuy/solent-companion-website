@@ -8,7 +8,7 @@ KX = KY * math.cos(math.radians(50.75))
 W, H = 1720, 5080
 XY = lambda lat, lon: ((N - lat) * KY, (E - lon) * KX)
 ROWS, COLS, PER = 336, 912, 960.0
-raw = np.frombuffer((APP / "content/depths.bin").read_bytes(), np.uint8).reshape(ROWS, COLS)
+raw = np.frombuffer((APP / "personal/depths.bin").read_bytes(), np.uint8).reshape(ROWS, COLS)
 dep = (raw.astype(float) - 50) / 10
 land = raw == 0
 wetness = np.where(land, 0.0, 1.0)

@@ -19,7 +19,7 @@ SEA, LAND = "#A9CDE0", "#EFEDE2"
 
 # --- coast, from the app's depth grid -------------------------------------------------------------
 ROWS, COLS, PER = 336, 912, 960.0
-grid = np.frombuffer((APP / "content/depths.bin").read_bytes(), np.uint8).reshape(ROWS, COLS)
+grid = np.frombuffer((APP / "personal/depths.bin").read_bytes(), np.uint8).reshape(ROWS, COLS)
 wet = (grid > 0).astype(float)
 wet = np.pad(wet, 1, mode="edge")
 for _ in range(2):
@@ -275,7 +275,7 @@ xy = [p(*q) for q in pts]
 line = "M" + "L".join("%.1f %.1f" % q for q in xy)
 disc = lambda q, n, r=11: f'<circle cx="{q[0]:.1f}" cy="{q[1]:.1f}" r="{r}" fill="#fff"/><circle cx="{q[0]:.1f}" cy="{q[1]:.1f}" r="{r-2}" fill="{BLUE}"/><text x="{q[0]:.1f}" y="{q[1]+4:.1f}" font-size="11.5" font-weight="700" fill="#fff" text-anchor="middle">{n}</text>'
 # Turns closer than a disc overlap on the phone too: draw the first and last over them.
-order = [1, 6, 2, 3, 4, 5, 0, 7]
+order = [1, len(xy) - 2, *range(2, len(xy) - 2), 0, len(xy) - 1]
 route = f'<path d="{line}" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="{line}" fill="none" stroke="{BLUE}" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>' + "".join(disc(xy[i], i + 1) for i in order)
 pm = f'<svg width="364" height="182" style="display:block">{p.base()}{marks(p, named_only=True, s=.7, gap=24, avoid=xy)}{label(p, "Yarmouth", 50.7005, -1.4945, 12)}{label(p, "Cowes", 50.7555, -1.2935, 12)}{label(p, "Beaulieu River", 50.7875, -1.405, 11)}{route}</svg>'
 hm = lambda m: f"{m // 60} h {m % 60} min"
@@ -286,7 +286,7 @@ phone("passage", f'''<div class="row" style="padding:4px 14px 10px"><span style=
 <div class="pad" style="padding-top:12px"><div class="row"><div class="sp"><div class="end"><span class="m">From</span><b style="font-weight:600">Cowes</b></div><div class="end"><span class="m">To</span><b style="font-weight:600">Yarmouth</b></div></div>{icon("ic_swap", 24, BLUE)}</div>
 <div class="row" style="gap:8px;align-items:stretch;margin:4px 0 10px">{card("Start now", nowt, False, nowt["start"])}{card("Best start", best, True, best["start"])}</div>
 <div class="b" style="margin-bottom:12px">Best start on other days</div><div style="font-size:23px;font-weight:600">{EX["nm"]:.1f} nm, {hm(best["min"])}</div><div class="t2" style="font-size:16px">Arrive {best["end"]} BST</div>
-<div class="m s" style="margin-top:6px">Advisory. Depths are averages over about 100 m (EMODnet), so rocks and sandbanks can be shallower: check every leg on your chart.</div></div>''', "map")
+<div class="m s" style="margin-top:6px">Advisory. This route follows channels, buoys and open water. It doesn't know how deep the water is: check every leg on your chart.</div></div>''', "map")
 
 find = lambda n: next(m for m in MARKS if m["name"] == n)
 KIND = {"PORT": "Port-hand buoy", "NORTH": "North cardinal", "STARBOARD": "Starboard-hand buoy"}
