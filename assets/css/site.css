@@ -65,7 +65,7 @@ details div{padding:0 40px 22px 0}
 footer{border-top:1.5px solid}
 footer .wrap{padding-block:44px;display:flex;gap:18px 60px;flex-wrap:wrap;font-size:16px}
 footer p{flex:1 1 420px}
-footer nav{all:unset;display:flex;gap:24px}
+footer nav{all:unset;display:flex;flex-wrap:wrap;gap:12px 24px}
 .prose{max-width:820px}
 .prose h1{font-size:clamp(38px,5vw,64px);line-height:1.05;font-weight:600;font-stretch:100%;margin-bottom:24px}
 .prose h2{font-size:27px;margin-top:48px}
@@ -103,6 +103,15 @@ table{font-size:16px}
 h2{font-size:32px}}
 .me{width:100%;height:auto;max-height:560px;object-fit:cover}
 .gap{margin-top:80px}
+form label{display:block;margin:20px 0 6px;font-weight:600}
+form label:first-child{margin-top:0}
+form input,form textarea{display:block;width:100%;font:inherit;color:var(--ink);background:#fff;border:2px solid #fff;border-radius:8px;padding:12px 14px}
+form textarea{resize:vertical}
+form [aria-invalid]{border-color:#ffb55c}
+form button{border:0;cursor:pointer}
+form button:disabled{opacity:.7}
+#contact-note{margin-top:18px;font-weight:600}
+.trap{position:absolute;left:-9999px}
 .phone{height:auto}
 @media(max-width:374px){nav{font-size:14px;gap:9px;padding:0 14px}
 #lamp{gap:6px}}

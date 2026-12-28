@@ -7,11 +7,12 @@ no cookies, no analytics.
 - `index.html`: the home page. The big block between `chart:start` and `chart:end` is the drawn chart; leave it alone and
   edit the words around it.
 - `privacy.html`: the privacy policy and disclaimer.
-- `assets/`: stylesheet, one small script (the boat and the red light), typefaces and pictures.
+- `assets/`: stylesheet, two small scripts (the boat and the red light; the contact form), typefaces and pictures.
 - `design/redesign-plan.md`: the idea behind the design, and its rules. `design/website-design.md`: the older plan; its
   copy rules still hold, its look doesn't.
 - `design/chart/`: draws the chart from the app's own data: `python3 design/chart/build.py <app repo>`.
-- `design/screens/`: draws the picture of the app's screen, until there are real screenshots.
+- `design/screens/`: made the old drawing of the app's screen. The site now shows a real screenshot.
+- `worker/contact-form.js`: the code that emails messages from the contact form. It runs on Cloudflare, not here.
 
 ## Look at it on your computer
 
@@ -24,9 +25,18 @@ python3 -m http.server 8000   # then open http://localhost:8000
 ## Publishing (owner)
 
 - The live site, solentcompanion.com, is whatever is on `main`: merging into it publishes in a minute or two.
-- **There's no sign-up form** (owner, 25 Dec 2026). Its Cloudflare Worker, `solent-join`, can be deleted in Cloudflare; a
-  copy of its code is in `worker/`.
+- **The contact form** needs its Cloudflare Worker first (steps below). Don't publish the form until a test message arrives.
 - **When the app is on Google Play,** follow the note in `index.html` (search for "WHEN THE APP IS LISTED").
+
+## The contact form (owner)
+
+The old sign-up form's Worker, `solent-join`, is reused with new code. In the Cloudflare dashboard:
+
+1. Workers & Pages, then `solent-join`, then **Edit code**. Replace everything with `worker/contact-form.js`, then **Deploy**.
+2. **Settings**, then **Variables and Secrets**, then **Add**. Type: Secret. Name: `TO`. Value: your own email address. Deploy.
+   It must be a verified address in Email Routing. Never put it in this repo, which anyone can read.
+3. **Settings**, then **Bindings**: there should still be a "Send email" one named `SEND`.
+4. **Settings**, then **Domains & Routes**, then **Add**, then **Custom domain**: `contact.solentcompanion.com`.
 
 ## Rules for the copy
 
