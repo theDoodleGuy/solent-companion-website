@@ -38,6 +38,8 @@ ruler border, compass rose, dividers and most of the buoys and soundings.
 - Two typefaces: Archivo, and a pencil hand for two short notes at most.
 - If something's added to the chart, take something else off.
 - No depths on the chart (27 Dec 2026): the public app has none, so numbers here would mislead. Never say a route has enough water.
+- Turns are marked with the app's own waypoint symbol, from the owner's sketch (28 Dec 2026): a square with a cross running out past it. Buoys are moved out a little so both show.
+- `app-passage.webp` is a real screenshot (app repo, `documents/play-store/screenshots/02-passage.png`) in a drawn frame. `design/screens/draw.py` made the old drawing.
 - Every buoy and time is real, or marked as an example.
 - On a phone, pieces of the chart sit between the words, never under them.
 
@@ -45,6 +47,5 @@ To redraw the chart: `python3 design/chart/build.py <app repo>`. It fits between
 
 ## Still to do
 
-1. Real screenshots from the owner's phone or emulator in place of `assets/img/app-passage.webp` (768 by 1600).
-2. The Google Play link, when the app is listed: see the note in `index.html`.
-3. New tide figures, if the work in the app repo's `documents/southampton-high-water.md` improves them.
+1. The Google Play link, when the app is listed: see the note in `index.html`.
+2. New tide figures, if the work in the app repo's `documents/southampton-high-water.md` improves them.
