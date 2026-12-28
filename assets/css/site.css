@@ -23,7 +23,7 @@ nav a{text-decoration:none;padding:12px 0}
 nav a:hover{text-decoration:underline}
 #lamp{font:inherit;color:inherit;background:none;border:0;padding:12px 0;min-height:48px;cursor:pointer;display:flex;gap:9px;align-items:center}
 #lamp i{width:13px;height:13px;border-radius:50%;background:#c4161c}
-#sheet{position:relative;height:calc(var(--u)*4900);overflow:hidden}
+#sheet{position:relative;height:calc(var(--u)*4900);overflow:clip}
 #big{position:absolute;inset:0;width:100%;height:auto}
 #ch text{font-family:Archivo;fill:var(--ink)}
 #ch .s text{font-style:italic;fill:#7b8f9c}
