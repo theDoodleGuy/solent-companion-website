@@ -2,11 +2,14 @@
 document.documentElement.classList.replace("no-js", "js");
 
 // Red light: the whole page in red, as the app does at night.
-const lamp = document.getElementById("lamp");
-lamp.addEventListener("click", () => {
-  const on = document.documentElement.classList.toggle("night");
-  lamp.setAttribute("aria-pressed", String(on));
-});
+// There's a button in the header and another beside the words about it.
+const lamps = document.querySelectorAll(".lamp");
+for (const lamp of lamps) {
+  lamp.addEventListener("click", () => {
+    const on = document.documentElement.classList.toggle("night");
+    for (const each of lamps) each.setAttribute("aria-pressed", String(on));
+  });
+}
 
 // The boat sails the pencil line as you scroll.
 const sheet = document.getElementById("sheet");

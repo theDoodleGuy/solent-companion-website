@@ -30,7 +30,7 @@ ruler border, compass rose, dividers and most of the buoys and soundings.
 | Green button | Get the app. Plain, with rounded corners: the owner hated the buoy shape and its label |
 | Magenta | Only for the caution, as on a chart |
 | Below the chart | Solid blocks, in this order: out on the water (deep blue), the caution (white), Google Play (deep blue), Paul (white), questions (pale blue), contact (deep blue) |
-| Red light | Turns the page red, as the app does at night |
+| Red light | Turns the page red, as the app does at night. In the header on computers; on phones only beside "Red at night", so the header stays the name and Get the app |
 
 ## Rules that keep it from slipping back
 

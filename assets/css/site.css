@@ -7,7 +7,7 @@
 *{box-sizing:border-box;min-width:0}
 .skip{position:absolute;left:-9999px}
 .skip:focus{left:12px;top:12px;z-index:30;background:#fff;padding:12px 18px}
-.no-js #lamp{display:none}
+.no-js .lamp{display:none}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{margin:0;font:400 18px/1.6 Archivo,"Arial Narrow",sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
 [hidden]{display:none!important}
@@ -21,8 +21,11 @@ nav{position:sticky;top:0;z-index:9;background:#fff;display:flex;align-items:cen
 nav b{margin-right:auto;font-stretch:115%;font-weight:600}
 nav a{text-decoration:none;padding:12px 0}
 nav a:hover{text-decoration:underline}
-#lamp{font:inherit;color:inherit;background:none;border:0;padding:12px 0;min-height:48px;cursor:pointer;display:flex;gap:9px;align-items:center}
-#lamp i{width:13px;height:13px;border-radius:50%;background:#c4161c}
+.lamp{font:inherit;color:inherit;background:none;border:0;padding:12px 0;min-height:48px;cursor:pointer;display:flex;gap:9px;align-items:center}
+.lamp i{flex:none;width:13px;height:13px;border-radius:50%;background:#c4161c}
+.lamp.try{margin-top:16px;padding:10px 18px;border:1.5px solid;border-radius:8px}
+.lamp.try i{background:#ff5a52}
+.lamp[aria-pressed=true] i{box-shadow:0 0 0 3px #fff,0 0 0 4.5px var(--ink)}
 #sheet{position:relative;height:calc(var(--u)*4900);overflow:clip}
 #big{position:absolute;inset:0;width:100%;height:auto}
 #ch text{font-family:Archivo;fill:var(--ink)}
@@ -113,7 +116,11 @@ form button:disabled{opacity:.7}
 #contact-note{margin-top:18px;font-weight:600}
 .trap{position:absolute;left:-9999px}
 .phone{height:auto}
-@media(max-width:374px){nav{font-size:14px;gap:9px;padding:0 14px}
-#lamp{gap:6px}}
+/* Phones: only the name and the link. While the page is red, a dot joins them to turn it off from anywhere. */
+@media(max-width:767px){nav b{white-space:normal;line-height:1.2}
+#lamp{display:none}
+.night #lamp{display:flex;min-width:44px;justify-content:center}
+#lamp span{position:absolute;left:-9999px}}
+@media(max-width:319px){nav{padding:0 14px;gap:9px}}
 @media(min-width:1024px) and (max-width:1300px){#features{--y:1860!important}
 #ships{--w:370!important}}
