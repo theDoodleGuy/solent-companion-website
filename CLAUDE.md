@@ -16,7 +16,7 @@ Plain static HTML/CSS for GitHub Pages; keep it that way unless the owner asks o
 - No cookies, analytics or anything from other companies: the privacy page says so. Fonts are our own files.
 - Colours are CSS custom properties in `assets/css/site.css`. Sand is only ever land; neighbouring sections never share a colour.
 - **The public app has no water depths** (27 Dec 2026), except published ones at tide gates. Never say a route is deep enough.
-- No sign-up or testers on the site (owner, 25 Dec 2026). "Coming to Google Play in the new year" until it's listed.
+- No sign-up or testers on the site (owner, 25 Dec 2026). The app is on Google Play (owner, 29 Dec 2026): every "get" button goes to its listing.
 - `main` is the live site. Work on a branch and merge only when the owner says so.
 - The app has no server, no notices feed and doesn't use UKHO tides. Check the app repo's `CLAUDE.md` before
   describing a feature.

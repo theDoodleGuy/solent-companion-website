@@ -29,12 +29,13 @@ ruler border, compass rose, dividers and most of the buoys and soundings.
 | Red box off Calshot | An MPZ at true scale round a 300 m ship |
 | Green button | Get the app. Plain, with rounded corners: the owner hated the buoy shape and its label |
 | Magenta | Only for the caution, as on a chart |
-| Below the chart | Deep blue, white and pale blue: Google Play, Paul, questions |
+| Below the chart | Solid blocks, in this order: out on the water (deep blue), the caution (white), Google Play (deep blue), Paul (white), questions (pale blue), contact (deep blue) |
 | Red light | Turns the page red, as the app does at night |
 
 ## Rules that keep it from slipping back
 
 - Sand is only ever land on the chart. Sections between are deep water blue, white or pale blue, never two the same in a row.
+- The block straight after the chart is deep blue: the chart ends in white water, so white there hides where it stops (29 Dec 2026).
 - Two typefaces: Archivo, and a pencil hand for two short notes at most.
 - If something's added to the chart, take something else off.
 - No depths on the chart (27 Dec 2026): the public app has none, so numbers here would mislead. Never say a route has enough water.
@@ -47,5 +48,4 @@ To redraw the chart: `python3 design/chart/build.py <app repo>`. It fits between
 
 ## Still to do
 
-1. The Google Play link, when the app is listed: see the note in `index.html`.
-2. New tide figures, if the work in the app repo's `documents/southampton-high-water.md` improves them.
+1. New tide figures, if the work in the app repo's `documents/southampton-high-water.md` improves them.

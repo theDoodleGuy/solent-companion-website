@@ -26,7 +26,7 @@ python3 -m http.server 8000   # then open http://localhost:8000
 
 - The live site, solentcompanion.com, is whatever is on `main`: merging into it publishes in a minute or two.
 - **The contact form** is sent by a Cloudflare Worker, set up on 29 December 2026 (below).
-- **When the app is on Google Play,** follow the note in `index.html` (search for "WHEN THE APP IS LISTED").
+- **The app is on Google Play.** Its address is in `index.html` in the menu, the top button, the Google Play section and the search-engine details.
 
 ## The contact form (owner)
 
