@@ -25,12 +25,13 @@ python3 -m http.server 8000   # then open http://localhost:8000
 ## Publishing (owner)
 
 - The live site, solentcompanion.com, is whatever is on `main`: merging into it publishes in a minute or two.
-- **The contact form** needs its Cloudflare Worker first (steps below). Don't publish the form until a test message arrives.
+- **The contact form** is sent by a Cloudflare Worker, set up on 29 December 2026 (below).
 - **When the app is on Google Play,** follow the note in `index.html` (search for "WHEN THE APP IS LISTED").
 
 ## The contact form (owner)
 
-The old sign-up form's Worker, `solent-join`, is reused with new code. In the Cloudflare dashboard:
+The old sign-up form's Worker, `solent-join`, is reused with new code, so don't delete it. This is set up already; to do it again,
+or after changing `worker/contact-form.js`, in the Cloudflare dashboard:
 
 1. Workers & Pages, then `solent-join`, then **Edit code**. Replace everything with `worker/contact-form.js`, then **Deploy**.
 2. **Settings**, then **Variables and Secrets**, then **Add**. Type: Secret. Name: `TO`. Value: your own email address. Deploy.
